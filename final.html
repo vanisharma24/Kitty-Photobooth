@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decorate & Download</title>
+
+    <link rel="icon" href="Assets/homepage/Favicon.png" type="image/x-icon"/>
+    <link rel="stylesheet" href="Stylesheet/final.css"/>
+</head>
+<body>
+    <div class="logo">
+        <img src="Assets/homepage/Logo.png" alt="Logo">
+    </div>
+
+    <div class="heading-content">
+        <div class="menu-header" style="display: none;"></div>
+        <div class="sticker-container">
+            <h1>Add Stickers!</h1>
+            <p>(drag to reposition)</p>
+            <div class="sticker-btns">
+                <button id="addPaw" class="sticker-btn paw-btn">Add Paw</button>
+                <button id="addMeow" class="sticker-btn meow-btn">Add Meow</button>
+                <button id="addHeart" class="sticker-btn heart-btn">Add Heart</button>
+                <button id="addCat" class="sticker-btn cat-btn">Add Cat</button>
+                <button id="reset" class="sticker-btn reset-btn">Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="canvasContainer">
+        <canvas id="finalCanvas" width="1176" height="1470"></canvas>
+    </div>
+
+    <div class="button-container">
+        <button id="downloadBtn">Download</button>
+        <button id="homeBtn">Home</button>
+    </div>
+
+    <script type="module" src="Javascripts/final.js"></script>
+    
+</body>
+</html>

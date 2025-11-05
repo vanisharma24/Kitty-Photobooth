@@ -1,0 +1,14 @@
+{
+  "name": "kitty-photobooth",
+  "version": "1.0.0",
+  "description": "A cozy pastel-themed photobooth web app with live camera capture, draggable stickers, and photo strip generation",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve ."
+  },
+  "author": "Vani Sharma",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "devDependencies": {
+    "serve": "^14.0.1"
+  }
+}

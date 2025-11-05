@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="Assets/homepage/Favicon.png" type="image/x-icon" />
+  <link rel="stylesheet" href="StyleSheet/camera.css"/>
+  <style>
+    /* hide the actual file input */
+    #uploadPhotoInput {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="logo">
+    <img src="Assets/homepage/Logo.png" alt="Logo">
+  </div>
+
+  <div class="photobooth-container" id="booth">
+    <canvas id="finalCanvas" width="1176" height="1470"></canvas>
+
+    <!-- hidden file input -->
+    <input type="file" id="uploadPhotoInput" accept="image/*" />
+
+    <img class="frame-overlay" src="Assets/camerapage/frame.png" alt="frame overlay" />
+  </div>
+
+  <div class="controls">
+    <button id="uploadPhoto">Upload Photo</button>
+    <button id="readyButton" disabled style="display:none;">Ready</button>
+  </div>
+
+  <script src="Javascripts/upload.js"></script>
+</body>
+</html>
